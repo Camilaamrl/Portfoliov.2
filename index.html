@@ -3,7 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Camila Amaral • IT Specialist & IoT Engineer</title>
+    <title>Camila Amaral • Bacharela em TI (IoT) | Python & Sistemas Embarcados</title>
+    <meta name="description" content="Portfólio de Camila Amaral: bacharela em Tecnologia da Informação (ênfase em IoT) e graduanda em Engenharia da Computação. Python, ESP32, automação e suporte N2.">
+    <meta name="theme-color" content="#0b1220">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Camila Amaral • Bacharela em TI (IoT) | Python & Sistemas Embarcados">
+    <meta property="og:description" content="IoT, automação e desenvolvimento Python. Projetos: SIQA (qualidade do ar com ESP32), sistema de tarjamento LGPD e MAP4PLAY.">
+    <meta property="og:url" content="https://camilaamrl.github.io/Portfoliov.2/">
+    <meta property="og:locale" content="pt_BR">
+    <!-- Para o cartão do LinkedIn mostrar imagem: salve uma imagem 1200x630 como og-image.png na mesma pasta e descomente a linha abaixo -->
+    <!-- <meta property="og:image" content="https://camilaamrl.github.io/Portfoliov.2/og-image.png"> -->
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2306b6d4'/%3E%3Ctext x='50' y='66' font-size='46' font-family='monospace' font-weight='bold' text-anchor='middle' fill='%23000'%3ECM%3C/text%3E%3C/svg%3E">
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -32,7 +42,6 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <!-- FontAwesome Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
     <style>
         /* Custom Customizations & Glow Effects */
@@ -140,6 +149,9 @@
         .pulse-live {
             animation: pulse-ring 2s infinite ease-in-out;
         }
+    
+        /* Ícones em SVG embutido (não dependem de fonte externa) */
+        .ic { width: 1em; height: 1em; display: inline-block; vertical-align: -0.125em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
     </style>
 </head>
 <body class="relative selection:bg-cyan-500 selection:text-black">
@@ -159,7 +171,7 @@
                 </div>
                 <div>
                     <span class="font-bold text-lg tracking-wide text-white">Camila <span class="text-cyanNeon">Amaral</span></span>
-                    <span class="block text-xs font-mono text-cyan-400/80">IT & IoT Engineer</span>
+                    <span class="block text-xs font-mono text-cyan-400/80">Bacharela em TI · IoT</span>
                 </div>
             </a>
 
@@ -174,13 +186,13 @@
 
             <div class="hidden md:flex items-center gap-4">
                 <a href="#contato" class="px-5 py-2.5 rounded-xl bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 font-semibold text-sm hover:bg-cyan-500/20 transition shadow-[0_0_15px_rgba(56,189,248,0.15)]">
-                    <i class="fa-solid fa-terminal mr-2"></i>Vamos conversar
+                    <svg class="ic mr-2" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 17 6-6-6-6"/><path d="M12 19h8"/></svg>Vamos conversar
                 </a>
             </div>
 
             <!-- Mobile Menu Toggle -->
             <button id="menu-btn" class="md:hidden text-gray-300 hover:text-cyanNeon text-xl p-2 focus:outline-none">
-                <i class="fa-solid fa-bars"></i>
+                <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg>
             </button>
         </div>
 
@@ -202,23 +214,27 @@
                 <div class="lg:col-span-7 space-y-6">
                     <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 font-mono text-xs tracking-wider">
                         <span class="w-2 h-2 rounded-full bg-cyan-400 pulse-live"></span>
-                        DISPONÍVEL PARA NOVOS PROJETOS & ENGENHARIA
+                        DISPONÍVEL PARA OPORTUNIDADES EM TI & IoT
                     </div>
                     
                     <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight leading-tight">
-                        Engenharia, Automação & <span class="glow-text">Inovação em TI</span>
+                        IoT, Automação & <span class="glow-text">Desenvolvimento Python</span>
                     </h1>
                     
                     <p class="text-gray-400 text-lg sm:text-xl font-normal max-w-2xl leading-relaxed">
-                        Olá, sou <strong class="text-white">Camila Amaral</strong>. Graduanda em Engenharia da Computação na UNIVESP e possuo vivências em suporte corporativo N1/N2, automação IoT, infraestrutura, desenvolvimento Python e <strong class="text-white">integrações com IA (Google Gemini)</strong>.
+                        Olá, sou <strong class="text-white">Camila Amaral</strong>. Bacharela em Tecnologia da Informação (ênfase em IoT) e graduanda em Engenharia da Computação na UNIVESP, com experiência em suporte corporativo N2, automação com Python, sistemas IoT com ESP32 e <strong class="text-white">integrações com IA</strong>.
                     </p>
 
                     <div class="flex flex-wrap gap-4 pt-2">
                         <a href="#projetos" class="px-7 py-3.5 rounded-xl bg-gradient-to-r from-cyan-500 to-indigo-600 text-black font-bold text-sm shadow-lg shadow-cyan-500/25 hover:opacity-95 transition transform hover:-translate-y-0.5 flex items-center gap-2">
-                            <i class="fa-solid fa-code"></i> Explorar Projetos
+                            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg> Explorar Projetos
                         </a>
                         <a href="#contato" class="px-7 py-3.5 rounded-xl glass-card text-white font-semibold text-sm hover:border-cyan-500/50 transition flex items-center gap-2">
-                            <i class="fa-solid fa-paper-plane text-cyan-400"></i> Entrar em Contato
+                            <svg class="ic text-cyan-400" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></svg> Entrar em Contato
+                        </a>
+                        <!-- Salve seu currículo como curriculo-camila-amaral.pdf na mesma pasta deste arquivo -->
+                        <a href="curriculo-camila-amaral.pdf" download class="px-7 py-3.5 rounded-xl glass-card text-white font-semibold text-sm hover:border-cyan-500/50 transition flex items-center gap-2">
+                            <svg class="ic text-cyan-400" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M12 18v-6"/><path d="m9 15 3 3 3-3"/></svg> Baixar Currículo
                         </a>
                     </div>
 
@@ -233,7 +249,7 @@
                         </div>
                         <div>
                             <span class="block text-xl font-bold text-emerald-400">Python & IA</span>
-                            Automação & Gemini API
+                            Automação & IA
                         </div>
                     </div>
                 </div>
@@ -255,7 +271,7 @@
                                 <h3 class="font-bold text-lg text-white">Camila A.</h3>
                                 <p class="text-xs text-gray-400 font-mono">Engenharia da Computação • UNIVESP</p>
                                 <span class="inline-flex items-center gap-1.5 mt-1 text-[11px] text-emerald-400 font-mono">
-                                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span> Status: Online & Focada
+                                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span> Status: Aberta a oportunidades
                                 </span>
                             </div>
                         </div>
@@ -267,20 +283,20 @@
                             </div>
                             <div class="flex justify-between items-center">
                                 <span class="text-gray-500">FOCO ATUAL:</span>
-                                <span class="text-purple-300">IoT, Gemini IA & Python</span>
+                                <span class="text-purple-300">IoT, IA & Python</span>
                             </div>
                             <div class="flex justify-between items-center">
-                                <span class="text-gray-500">SEGURANÇA:</span>
-                                <span class="text-emerald-300">LGPD Compliance</span>
+                                <span class="text-gray-500">EXPERIÊNCIA:</span>
+                                <span class="text-emerald-300">Suporte N2 & LGPD</span>
                             </div>
                         </div>
 
                         <div class="mt-6 flex justify-between items-center pt-4 border-t border-gray-800/60">
                             <span class="text-xs text-gray-400">Conecte-se comigo:</span>
                             <div class="flex gap-3 text-lg">
-                                <a href="https://www.linkedin.com/in/camilaapm/" target="_blank" class="w-9 h-9 rounded-lg bg-gray-900 border border-gray-800 flex items-center justify-center text-gray-300 hover:text-cyan-400 hover:border-cyan-500/40 transition"><i class="fa-brands fa-linkedin-in"></i></a>
-                                <a href="https://github.com/Camilaamrl" target="_blank" class="w-9 h-9 rounded-lg bg-gray-900 border border-gray-800 flex items-center justify-center text-gray-300 hover:text-cyan-400 hover:border-cyan-500/40 transition"><i class="fa-brands fa-github"></i></a>
-                                <a href="mailto:amaralmelo.camila@gmail.com" class="w-9 h-9 rounded-lg bg-gray-900 border border-gray-800 flex items-center justify-center text-gray-300 hover:text-cyan-400 hover:border-cyan-500/40 transition"><i class="fa-solid fa-envelope"></i></a>
+                                <a href="https://www.linkedin.com/in/camilaapm/" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-lg bg-gray-900 border border-gray-800 flex items-center justify-center text-gray-300 hover:text-cyan-400 hover:border-cyan-500/40 transition"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+                                <a href="https://github.com/Camilaamrl" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-lg bg-gray-900 border border-gray-800 flex items-center justify-center text-gray-300 hover:text-cyan-400 hover:border-cyan-500/40 transition"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg></a>
+                                <a href="mailto:amaralmelo.camila@gmail.com" class="w-9 h-9 rounded-lg bg-gray-900 border border-gray-800 flex items-center justify-center text-gray-300 hover:text-cyan-400 hover:border-cyan-500/40 transition"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></a>
                             </div>
                         </div>
                     </div>
@@ -298,65 +314,53 @@
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
                 <div class="glass-card p-8 rounded-2xl space-y-4">
                     <h3 class="text-xl font-bold text-white flex items-center gap-3">
-                        <i class="fa-solid fa-terminal text-cyan-400"></i> Visão Geral & Trajetória
+                        <svg class="ic text-cyan-400" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 17 6-6-6-6"/><path d="M12 19h8"/></svg> Visão Geral & Trajetória
                     </h3>
                     <p class="text-gray-300 leading-relaxed text-sm sm:text-base">
-                        Profissional polivalente em tecnologia da informação, combinando vivência prática em suporte técnico corporativo de nível N2, gestão de ambientes Microsoft 365, redes e infraestrutura com desenvolvimento de software focado em automação, dados públicos e aplicação de soluções baseadas em Inteligência Artificial.
+                        Atuo na interseção entre sistemas embarcados, automação e desenvolvimento de software. Tenho experiência prática em suporte técnico corporativo de nível N2, gestão de ambientes Microsoft 365 e segurança de rede, além de desenvolvimento em Python para automação de processos e conformidade com a LGPD.
                     </p>
                     <p class="text-gray-300 leading-relaxed text-sm sm:text-base">
-                        Graduada em Tecnologia da Informação com ênfase em IoT pela UNIVESP e atualmente cursando Engenharia da Computação, busco construir soluções inteligentes que unem hardware, software e LLMs (como Google Gemini) para resolver problemas reais com escalabilidade e segurança.
+                        Bacharela em Tecnologia da Informação (ênfase em IoT) pela UNIVESP e cursando Engenharia da Computação, busco construir soluções que unem hardware, software e IA para resolver problemas reais.
                     </p>
                 </div>
 
                 <div class="glass-card p-8 rounded-2xl space-y-6">
                     <h3 class="text-xl font-bold text-white flex items-center gap-3">
-                        <i class="fa-solid fa-microchip text-purple-400"></i> Diferenciais Tecnológicos
+                        <svg class="ic text-purple-400" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/><path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/></svg> Onde já apliquei na prática
                     </h3>
                     <div class="space-y-4 font-mono text-xs">
-                        <div class="space-y-1">
-                            <div class="flex justify-between text-gray-300">
-                                <span>Infraestrutura & Suporte N2 / M365</span>
-                                <span class="text-cyan-400">95%</span>
-                            </div>
-                            <div class="w-full bg-gray-900 h-2 rounded-full overflow-hidden border border-gray-800">
-                                <div class="bg-gradient-to-r from-cyan-500 to-indigo-500 h-full rounded-full" style="width: 95%;"></div>
+                        <div class="flex gap-3 items-start">
+                            <svg class="ic text-cyan-400 mt-0.5" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+                            <div>
+                                <span class="block text-gray-200">Infraestrutura & Suporte N2 / M365</span>
+                                <span class="block text-gray-500 mt-0.5">Analista N2 na MDB e estágio na Prefeitura de SP</span>
                             </div>
                         </div>
-
-                        <div class="space-y-1">
-                            <div class="flex justify-between text-gray-300">
-                                <span>Desenvolvimento Python / Flask & APIs</span>
-                                <span class="text-purple-400">90%</span>
-                            </div>
-                            <div class="w-full bg-gray-900 h-2 rounded-full overflow-hidden border border-gray-800">
-                                <div class="bg-gradient-to-r from-purple-500 to-indigo-500 h-full rounded-full" style="width: 90%;"></div>
+                        <div class="flex gap-3 items-start">
+                            <svg class="ic text-purple-400 mt-0.5" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+                            <div>
+                                <span class="block text-gray-200">Python / Flask & Automação</span>
+                                <span class="block text-gray-500 mt-0.5">Sistema de tarjamento automático com LGPD (Prefeitura de SP)</span>
                             </div>
                         </div>
-
-                        <div class="space-y-1">
-                            <div class="flex justify-between text-gray-300">
-                                <span>Sistemas IoT & Microcontroladores (ESP32)</span>
-                                <span class="text-emerald-400">88%</span>
-                            </div>
-                            <div class="w-full bg-gray-900 h-2 rounded-full overflow-hidden border border-gray-800">
-                                <div class="bg-gradient-to-r from-emerald-500 to-cyan-500 h-full rounded-full" style="width: 88%;"></div>
+                        <div class="flex gap-3 items-start">
+                            <svg class="ic text-emerald-400 mt-0.5" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+                            <div>
+                                <span class="block text-gray-200">IoT & ESP32</span>
+                                <span class="block text-gray-500 mt-0.5">SIQA: Projeto Integrador, 12 h de teste contínuo</span>
                             </div>
                         </div>
-
-                        <div class="space-y-1">
-                            <div class="flex justify-between text-gray-300">
-                                <span>Inteligência Artificial (Gemini API & Prompts)</span>
-                                <span class="text-cyan-400">86%</span>
-                            </div>
-                            <div class="w-full bg-gray-900 h-2 rounded-full overflow-hidden border border-gray-800">
-                                <div class="bg-gradient-to-r from-cyan-400 to-purple-500 h-full rounded-full" style="width: 86%;"></div>
+                        <div class="flex gap-3 items-start">
+                            <svg class="ic text-cyan-400 mt-0.5" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+                            <div>
+                                <span class="block text-gray-200">Inteligência Artificial (IA)</span>
+                                <span class="block text-gray-500 mt-0.5">Integrações e engenharia de prompts em projetos de automação</span>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
-
         <!-- COMPETÊNCIAS / STACK -->
         <section id="competencias" class="py-20 border-t border-gray-800/60">
             <div class="mb-12">
@@ -368,7 +372,7 @@
                 <!-- Stack Card 1 -->
                 <div class="glass-card p-6 rounded-2xl space-y-4">
                     <div class="w-12 h-12 rounded-xl bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center text-cyan-400 text-xl">
-                        <i class="fa-solid fa-server"></i>
+                        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><path d="M6 6h.01"/><path d="M6 18h.01"/></svg>
                     </div>
                     <h3 class="font-bold text-lg text-white">Infra & Suporte N2</h3>
                     <p class="text-xs text-gray-400">Gestão avançada de ambientes corporativos e solução de incidentes complexos.</p>
@@ -383,52 +387,52 @@
                 <!-- Stack Card 2 -->
                 <div class="glass-card p-6 rounded-2xl space-y-4">
                     <div class="w-12 h-12 rounded-xl bg-purple-500/10 border border-purple-500/30 flex items-center justify-center text-purple-400 text-xl">
-                        <i class="fa-solid fa-code"></i>
+                        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg>
                     </div>
                     <h3 class="font-bold text-lg text-white">Linguagens & Backend</h3>
                     <p class="text-xs text-gray-400">Desenvolvimento de APIs robustas, scripts de automação e aplicações web.</p>
                     <div class="flex flex-wrap gap-2 pt-2">
                         <span class="px-2.5 py-1 rounded-md bg-gray-900 text-purple-300 font-mono text-[11px] border border-gray-800">Python</span>
-                        <span class="px-2.5 py-1 rounded-md bg-gray-900 text-purple-300 font-mono text-[11px] border border-gray-800">Flask / Django</span>
+                        <span class="px-2.5 py-1 rounded-md bg-gray-900 text-purple-300 font-mono text-[11px] border border-gray-800">Flask</span>
                         <span class="px-2.5 py-1 rounded-md bg-gray-900 text-purple-300 font-mono text-[11px] border border-gray-800">JavaScript</span>
                         <span class="px-2.5 py-1 rounded-md bg-gray-900 text-purple-300 font-mono text-[11px] border border-gray-800">SQL / PostgreSQL</span>
                     </div>
                 </div>
 
-                <!-- Stack Card 3 - NOVO CARD: IA & Gemini -->
+                <!-- Stack Card 3 - NOVO CARD: IA -->
                 <div class="glass-card p-6 rounded-2xl space-y-4 border-cyan-500/30">
                     <div class="w-12 h-12 rounded-xl bg-cyan-500/20 border border-cyan-500/40 flex items-center justify-center text-cyan-300 text-xl">
-                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path d="M20 3v4"/><path d="M22 5h-4"/><path d="M4 17v2"/><path d="M5 18H3"/></svg>
                     </div>
                     <h3 class="font-bold text-lg text-white">Inteligência Artificial</h3>
-                    <p class="text-xs text-gray-400">Integração de LLMs, automação inteligente e uso avançado do ecossistema Gemini.</p>
+                    <p class="text-xs text-gray-400">Integração de LLMs e automação inteligente em projetos.</p>
                     <div class="flex flex-wrap gap-2 pt-2">
-                        <span class="px-2.5 py-1 rounded-md bg-gray-900 text-cyan-300 font-mono text-[11px] border border-gray-800">Google Gemini API</span>
+                        <span class="px-2.5 py-1 rounded-md bg-gray-900 text-cyan-300 font-mono text-[11px] border border-gray-800">APIs de IA</span>
                         <span class="px-2.5 py-1 rounded-md bg-gray-900 text-cyan-300 font-mono text-[11px] border border-gray-800">Eng. de Prompts</span>
                         <span class="px-2.5 py-1 rounded-md bg-gray-900 text-cyan-300 font-mono text-[11px] border border-gray-800">LLM Integration</span>
-                        <span class="px-2.5 py-1 rounded-md bg-gray-900 text-cyan-300 font-mono text-[11px] border border-gray-800">Agentes de IA</span>
+                        <span class="px-2.5 py-1 rounded-md bg-gray-900 text-cyan-300 font-mono text-[11px] border border-gray-800">NLP / OCR</span>
                     </div>
                 </div>
 
                 <!-- Stack Card 4 -->
                 <div class="glass-card p-6 rounded-2xl space-y-4">
                     <div class="w-12 h-12 rounded-xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 text-xl">
-                        <i class="fa-solid fa-microchip"></i>
+                        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/><path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/></svg>
                     </div>
                     <h3 class="font-bold text-lg text-white">IoT & Sistemas</h3>
                     <p class="text-xs text-gray-400">Integração de hardware inteligente, sensores e telemetria em tempo real.</p>
                     <div class="flex flex-wrap gap-2 pt-2">
                         <span class="px-2.5 py-1 rounded-md bg-gray-900 text-emerald-300 font-mono text-[11px] border border-gray-800">ESP32 / Arduino</span>
                         <span class="px-2.5 py-1 rounded-md bg-gray-900 text-emerald-300 font-mono text-[11px] border border-gray-800">Sensores Ambientais</span>
-                        <span class="px-2.5 py-1 rounded-md bg-gray-900 text-emerald-300 font-mono text-[11px] border border-gray-800">MQTT / Protocolos</span>
-                        <span class="px-2.5 py-1 rounded-md bg-gray-900 text-emerald-300 font-mono text-[11px] border border-gray-800">QGIS / Geodados</span>
+                        <span class="px-2.5 py-1 rounded-md bg-gray-900 text-emerald-300 font-mono text-[11px] border border-gray-800">Wi-Fi / HTTP</span>
+                        <span class="px-2.5 py-1 rounded-md bg-gray-900 text-emerald-300 font-mono text-[11px] border border-gray-800">PostGIS / Geodados</span>
                     </div>
                 </div>
 
                 <!-- Stack Card 5 -->
                 <div class="glass-card p-6 rounded-2xl space-y-4">
                     <div class="w-12 h-12 rounded-xl bg-blue-500/10 border border-blue-500/30 flex items-center justify-center text-blue-400 text-xl">
-                        <i class="fa-solid fa-boxes-stacked"></i>
+                        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg>
                     </div>
                     <h3 class="font-bold text-lg text-white">DevOps & Ferramentas</h3>
                     <p class="text-xs text-gray-400">Controle de versão, conteinerização e metodologias ágeis de gestão.</p>
@@ -453,16 +457,17 @@
                 <!-- Item 1 -->
                 <div class="glass-card p-8 rounded-2xl relative border-l-4 border-l-cyan-500">
                     <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
-                        <span class="text-xs font-mono text-cyan-400 uppercase tracking-wider">Prestadora de Serviços & Consultoria Tecnológica</span>
-                        <span class="text-xs font-mono text-gray-500">Atuação Contínua / Autônoma</span>
+                        <span class="text-xs font-mono text-cyan-400 uppercase tracking-wider">MDB Gestão e Tecnologia</span>
+                        <span class="text-xs font-mono text-gray-500">jun/2026 – ago/2026 · Híbrido</span>
                     </div>
-                    <h3 class="text-xl font-bold text-white mb-2">Consultora de TI & Infraestrutura (MDB Tecnologia)</h3>
+                    <h3 class="text-xl font-bold text-white mb-2">Analista de Suporte e Desenvolvimento / Helpdesk N2</h3>
                     <p class="text-gray-300 text-sm leading-relaxed mb-4">
-                        Prestação de serviços de consultoria especializada em suporte de TI, configuração de redes corporativas (UniFi), estruturação de ambientes Microsoft 365, políticas de segurança e automação de rotinas operacionais para otimização de performance.
+                        Sustentação de ambientes corporativos, análise de logs, automação de rotinas administrativas e suporte técnico de nível 2, com gestão de fluxos em Microsoft 365 e segurança de rede.
                     </p>
                     <div class="flex flex-wrap gap-2 font-mono text-xs">
                         <span class="px-2.5 py-1 rounded bg-gray-900 text-gray-300 border border-gray-800">Suporte N2</span>
-                        <span class="px-2.5 py-1 rounded bg-gray-900 text-gray-300 border border-gray-800">Redes & Segurança</span>
+                        <span class="px-2.5 py-1 rounded bg-gray-900 text-gray-300 border border-gray-800">Análise de Logs</span>
+                        <span class="px-2.5 py-1 rounded bg-gray-900 text-gray-300 border border-gray-800">Segurança de Rede</span>
                         <span class="px-2.5 py-1 rounded bg-gray-900 text-gray-300 border border-gray-800">Microsoft 365</span>
                     </div>
                 </div>
@@ -470,17 +475,22 @@
                 <!-- Item 2 -->
                 <div class="glass-card p-8 rounded-2xl relative border-l-4 border-l-purple-500">
                     <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
-                        <span class="text-xs font-mono text-purple-400 uppercase tracking-wider">Prefeitura Municipal de São Paulo (SEGES/SMG)</span>
-                        <span class="text-xs font-mono text-gray-500">Experiência em Órgão Público</span>
+                        <span class="text-xs font-mono text-purple-400 uppercase tracking-wider">Prefeitura de São Paulo · SEGES-COTIC</span>
+                        <span class="text-xs font-mono text-gray-500">jul/2024 – jun/2026</span>
                     </div>
-                    <h3 class="text-xl font-bold text-white mb-2">Estágio em TI & Infraestrutura</h3>
+                    <h3 class="text-xl font-bold text-white mb-2">Estagiária de TI (Sistemas e Infraestrutura)</h3>
                     <p class="text-gray-300 text-sm leading-relaxed mb-4">
-                        Atuação na Coordenadoria de Tecnologia da Informação e Comunicação, participando ativamente do suporte tecnológico, gestão de ativos e no desenvolvimento do inovador <strong class="text-white">Sistema de Tarjamento da Gestão</strong> para conformidade rigorosa com a LGPD.
+                        Desenvolvimento e sustentação de soluções internas voltadas à eficiência operacional e à conformidade com a LGPD.
                     </p>
+                    <ul class="text-gray-300 text-sm leading-relaxed mb-4 space-y-2 list-disc pl-5">
+                        <li>Desenvolvi, em equipe de três pessoas, uma aplicação web em Python (Flask, spaCy NER, PyMuPDF e OCR) que identifica e tarja automaticamente dados sensíveis em documentos digitais.</li>
+                        <li>Substituí um processo manual, em que cada dado era localizado e tarjado individualmente, por um fluxo que processa o documento em segundos após o upload (cerca de 30 páginas).</li>
+                        <li>Atuo na evolução contínua da ferramenta, refinando a precisão da detecção.</li>
+                    </ul>
                     <div class="flex flex-wrap gap-2 font-mono text-xs">
                         <span class="px-2.5 py-1 rounded bg-gray-900 text-gray-300 border border-gray-800">LGPD Compliance</span>
                         <span class="px-2.5 py-1 rounded bg-gray-900 text-gray-300 border border-gray-800">Python / Flask</span>
-                        <span class="px-2.5 py-1 rounded bg-gray-900 text-gray-300 border border-gray-800">Suporte Técnico</span>
+                        <span class="px-2.5 py-1 rounded bg-gray-900 text-gray-300 border border-gray-800">spaCy / OCR</span>
                     </div>
                 </div>
 
@@ -488,15 +498,15 @@
                 <div class="glass-card p-8 rounded-2xl relative border-l-4 border-l-emerald-500">
                     <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
                         <span class="text-xs font-mono text-emerald-400 uppercase tracking-wider">UNIVESP • Universidade Virtual do Estado de São Paulo</span>
-                        <span class="text-xs font-mono text-gray-500">Formação Acadêmica</span>
+                        <span class="text-xs font-mono text-gray-500">TI concluído em 2026 · Eng. da Computação (previsão 2028)</span>
                     </div>
-                    <h3 class="text-xl font-bold text-white mb-2">Engenharia da Computação & Tecnologia em IoT</h3>
+                    <h3 class="text-xl font-bold text-white mb-2">Bacharelado em TI (ênfase em IoT) · Engenharia da Computação</h3>
                     <p class="text-gray-300 text-sm leading-relaxed mb-4">
-                        Graduada em Tecnologia da Informação com ênfase em IoT e cursando Engenharia da Computação. Desenvolvimento de projetos integradores de alto impacto nas áreas de monitoramento ambiental inteligente, sistemas embarcados e computação em nuvem.
+                        Bacharela em Tecnologia da Informação (ênfase em IoT) e cursando Engenharia da Computação. Projetos integradores em monitoramento ambiental, sistemas embarcados e computação em nuvem.
                     </p>
                     <div class="flex flex-wrap gap-2 font-mono text-xs">
                         <span class="px-2.5 py-1 rounded bg-gray-900 text-gray-300 border border-gray-800">Sistemas Embarcados</span>
-                        <span class="px-2.5 py-1 rounded bg-gray-900 text-gray-300 border border-gray-800">Machine Learning</span>
+                        <span class="px-2.5 py-1 rounded bg-gray-900 text-gray-300 border border-gray-800">Computação em Nuvem</span>
                         <span class="px-2.5 py-1 rounded bg-gray-900 text-gray-300 border border-gray-800">Projetos Integradores</span>
                     </div>
                 </div>
@@ -510,30 +520,30 @@
                     <span class="text-cyan-400 font-mono text-xs uppercase tracking-widest block mb-2">// 04. VITRINE DE PROJETOS</span>
                     <h2 class="text-3xl sm:text-4xl font-bold tracking-tight">Projetos em Destaque</h2>
                 </div>
-                <a href="https://github.com/Camilaamrl" target="_blank" class="text-sm font-mono text-cyan-400 hover:underline flex items-center gap-2">
-                    Ver todos no GitHub <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                <a href="https://github.com/Camilaamrl" target="_blank" rel="noopener noreferrer" class="text-sm font-mono text-cyan-400 hover:underline flex items-center gap-2">
+                    Ver todos no GitHub <svg class="ic text-xs" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
                 </a>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
                 <!-- Projeto 1 -->
                 <div class="glass-card rounded-2xl overflow-hidden flex flex-col justify-between group">
                     <div class="p-6 space-y-4">
                         <div class="flex justify-between items-center">
                             <span class="px-3 py-1 rounded-full bg-cyan-500/10 text-cyan-400 font-mono text-xs border border-cyan-500/30">LGPD & Python</span>
-                            <i class="fa-solid fa-shield-halved text-cyan-400 text-xl"></i>
+                            <svg class="ic text-cyan-400 text-xl" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg>
                         </div>
                         <h3 class="text-xl font-bold text-white group-hover:text-cyan-400 transition">Sistema de Tarjamento da Gestão</h3>
                         <p class="text-gray-400 text-sm leading-relaxed">
-                            Aplicação desenvolvida em Python e Flask utilizando contêineres Docker para automatizar a identificação, remoção e tarjamento de dados sensíveis e sigilosos em documentos da administração pública.
+                            Aplicação web em Python (Flask, spaCy NER, PyMuPDF e OCR) que identifica e tarja automaticamente dados sensíveis em documentos digitais, em conformidade com a LGPD. Substitui o tarjamento manual: o documento é processado em segundos após o upload (cerca de 30 páginas). Desenvolvido em equipe de 3 pessoas na Prefeitura de São Paulo.
                         </p>
                     </div>
                     <div class="p-6 pt-0 border-t border-gray-800/60 mt-4 flex justify-between items-center bg-gray-950/40">
                         <div class="flex gap-2 font-mono text-[10px] text-gray-400">
-                            <span>Flask</span> • <span>Docker</span> • <span>Git</span>
+                            <span>Flask</span> • <span>spaCy</span> • <span>OCR</span> • <span>Docker</span>
                         </div>
-                        <a href="https://github.com/ErikaSenaa/tarjaAi-" target="_blank" class="text-xs font-mono font-bold text-cyan-400 hover:underline flex items-center gap-1">
-                            Código <i class="fa-solid fa-chevron-right text-[10px]"></i>
+                        <a href="https://github.com/ErikaSenaa/tarjaAi-" target="_blank" rel="noopener noreferrer" class="text-xs font-mono font-bold text-cyan-400 hover:underline flex items-center gap-1">
+                            Código <svg class="ic text-[10px]" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
                         </a>
                     </div>
                 </div>
@@ -542,30 +552,57 @@
                 <div class="glass-card rounded-2xl overflow-hidden flex flex-col justify-between group">
                     <div class="p-6 space-y-4">
                         <div class="flex justify-between items-center">
-                            <span class="px-3 py-1 rounded-full bg-purple-500/10 text-purple-400 font-mono text-xs border border-purple-500/30">IoT & PI4</span>
-                            <i class="fa-solid fa-cloud-sun text-purple-400 text-xl"></i>
+                            <span class="px-3 py-1 rounded-full bg-purple-500/10 text-purple-400 font-mono text-xs border border-purple-500/30">IoT & Analytics</span>
+                            <svg class="ic text-purple-400 text-xl" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="M20 12h2"/><path d="m19.07 4.93-1.41 1.41"/><path d="M15.947 12.65a4 4 0 0 0-5.925-4.128"/><path d="M13 22H7a5 5 0 1 1 4.9-6H13a3 3 0 0 1 0 6Z"/></svg>
                         </div>
-                        <h3 class="text-xl font-bold text-white group-hover:text-purple-400 transition">Monitoramento de Ar e Energia (SIQA)</h3>
+                        <h3 class="text-xl font-bold text-white group-hover:text-purple-400 transition">SIQA: Sistema Inteligente de Qualidade do Ar</h3>
                         <p class="text-gray-400 text-sm leading-relaxed">
-                            Sistema inteligente integrando microcontroladores ESP32 IoT, sensores de qualidade do ar e painéis analíticos em tempo real para controle ambiental otimizado em ambientes fechados.
+                            Projeto Integrador (UNIVESP), em equipe de 7 pessoas. Sensores de CO₂ (SCD40), temperatura e umidade (DHT22) e poeira, ligados a um ESP32, enviam dados por Wi-Fi/HTTP ao Supabase; um dashboard web mostra a qualidade do ar em tempo real, com alertas e histórico. Validado em 12 h de operação contínua (~4.320 registros, atualização em 1 a 2 s). Minha parte: organização, dashboard e back-end.
                         </p>
                     </div>
                     <div class="p-6 pt-0 border-t border-gray-800/60 mt-4 flex justify-between items-center bg-gray-950/40">
                         <div class="flex gap-2 font-mono text-[10px] text-gray-400">
-                            <span>ESP32</span> • <span>Sensores</span> • <span>Dashboard</span>
+                            <span>ESP32</span> • <span>Supabase</span> • <span>Dashboard</span>
                         </div>
-                        <a href="https://github.com/Camilaamrl/SIQA" target="_blank" class="text-xs font-mono font-bold text-purple-400 hover:underline flex items-center gap-1">
-                            Código <i class="fa-solid fa-chevron-right text-[10px]"></i>
+                        <div class="flex gap-4">
+                            <a href="https://camilaamrl.github.io/SIQA/" target="_blank" rel="noopener noreferrer" class="text-xs font-mono font-bold text-purple-400 hover:underline flex items-center gap-1">
+                                Demo <svg class="ic text-[10px]" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+                            </a>
+                            <a href="https://github.com/Camilaamrl/SIQA" target="_blank" rel="noopener noreferrer" class="text-xs font-mono font-bold text-purple-400 hover:underline flex items-center gap-1">
+                                Código <svg class="ic text-[10px]" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projeto 3: MAP4PLAY -->
+                <div class="glass-card rounded-2xl overflow-hidden flex flex-col justify-between group">
+                    <div class="p-6 space-y-4">
+                        <div class="flex justify-between items-center">
+                            <span class="px-3 py-1 rounded-full bg-cyan-500/10 text-cyan-400 font-mono text-xs border border-cyan-500/30">Web, Mobile & Geodados</span>
+                            <svg class="ic text-cyan-400 text-xl" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-white group-hover:text-cyan-400 transition">MAP4PLAY: Geolocalização e Acessibilidade</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed">
+                            Plataforma colaborativa web e mobile para o mapeamento de quadras esportivas públicas e de recursos de acessibilidade, para ampliar o uso da estrutura esportiva da cidade de São Paulo. Projeto Integrador (UNIVESP), em grupo, com banco de dados PostgreSQL/PostGIS.
+                        </p>
+                    </div>
+                    <div class="p-6 pt-0 border-t border-gray-800/60 mt-4 flex justify-between items-center bg-gray-950/40">
+                        <div class="flex gap-2 font-mono text-[10px] text-gray-400">
+                            <span>PHP</span> • <span>PostgreSQL</span> • <span>JavaScript</span>
+                        </div>
+                        <a href="https://github.com/MAP4PLAY/newMap4play" target="_blank" rel="noopener noreferrer" class="text-xs font-mono font-bold text-cyan-400 hover:underline flex items-center gap-1">
+                            Código <svg class="ic text-[10px]" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
                         </a>
                     </div>
                 </div>
 
-                <!-- Projeto 3 -->
+                <!-- Projeto 4 -->
                 <div class="glass-card rounded-2xl overflow-hidden flex flex-col justify-between group">
                     <div class="p-6 space-y-4">
                         <div class="flex justify-between items-center">
                             <span class="px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-400 font-mono text-xs border border-emerald-500/30">Sustentabilidade</span>
-                            <i class="fa-solid fa-leaf text-emerald-400 text-xl"></i>
+                            <svg class="ic text-emerald-400 text-xl" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
                         </div>
                         <h3 class="text-xl font-bold text-white group-hover:text-emerald-400 transition">Inova Eco</h3>
                         <p class="text-gray-400 text-sm leading-relaxed">
@@ -576,8 +613,8 @@
                         <div class="flex gap-2 font-mono text-[10px] text-gray-400">
                             <span>Web</span> • <span>UX/UI</span> • <span>JavaScript</span>
                         </div>
-                        <a href="https://github.com/Camilaamrl/Melhores-Praticas-de-Estagio" target="_blank" class="text-xs font-mono font-bold text-emerald-400 hover:underline flex items-center gap-1">
-                            Código <i class="fa-solid fa-chevron-right text-[10px]"></i>
+                        <a href="https://github.com/Camilaamrl/Melhores-Praticas-de-Estagio" target="_blank" rel="noopener noreferrer" class="text-xs font-mono font-bold text-emerald-400 hover:underline flex items-center gap-1">
+                            Código <svg class="ic text-[10px]" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
                         </a>
                     </div>
                 </div>
@@ -591,16 +628,16 @@
                 <h2 class="text-3xl sm:text-4xl font-bold tracking-tight">Vamos Conversar?</h2>
             </div>
 
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
-                <div class="lg:col-span-5 space-y-6">
-                    <p class="text-gray-300 text-base leading-relaxed">
-                        Estou aberta a novas oportunidades profissionais, consultorias em infraestrutura de TI, projetos em desenvolvimento de software, automação IoT e engenharia computacional.
+            <div class="grid grid-cols-1 gap-12">
+                <div class="space-y-6">
+                    <p class="text-gray-300 text-base leading-relaxed max-w-2xl">
+                        Estou aberta a oportunidades em IoT, automação, infraestrutura e desenvolvimento de software, em São Paulo (presencial, híbrido ou remoto). Fale comigo por e-mail ou LinkedIn.
                     </p>
 
-                    <div class="space-y-4 font-mono text-sm">
+                    <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 font-mono text-sm">
                         <a href="mailto:amaralmelo.camila@gmail.com" class="glass-card p-4 rounded-xl flex items-center gap-4 hover:border-cyan-500/40 transition group">
                             <div class="w-10 h-10 rounded-lg bg-cyan-500/10 text-cyan-400 flex items-center justify-center group-hover:scale-110 transition">
-                                <i class="fa-solid fa-envelope"></i>
+                                <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
                             </div>
                             <div>
                                 <span class="block text-xs text-gray-500">E-MAIL PROFISSIONAL</span>
@@ -608,9 +645,9 @@
                             </div>
                         </a>
 
-                        <a href="https://linkedin.com/in/camilaapm" target="_blank" class="glass-card p-4 rounded-xl flex items-center gap-4 hover:border-cyan-500/40 transition group">
+                        <a href="https://linkedin.com/in/camilaapm" target="_blank" rel="noopener noreferrer" class="glass-card p-4 rounded-xl flex items-center gap-4 hover:border-cyan-500/40 transition group">
                             <div class="w-10 h-10 rounded-lg bg-cyan-500/10 text-cyan-400 flex items-center justify-center group-hover:scale-110 transition">
-                                <i class="fa-brands fa-linkedin-in"></i>
+                                <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
                             </div>
                             <div>
                                 <span class="block text-xs text-gray-500">LINKEDIN</span>
@@ -618,49 +655,15 @@
                             </div>
                         </a>
 
-                        <a href="https://github.com/Camilaamrl" target="_blank" class="glass-card p-4 rounded-xl flex items-center gap-4 hover:border-cyan-500/40 transition group">
+                        <a href="https://github.com/Camilaamrl" target="_blank" rel="noopener noreferrer" class="glass-card p-4 rounded-xl flex items-center gap-4 hover:border-cyan-500/40 transition group">
                             <div class="w-10 h-10 rounded-lg bg-cyan-500/10 text-cyan-400 flex items-center justify-center group-hover:scale-110 transition">
-                                <i class="fa-brands fa-github"></i>
+                                <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
                             </div>
                             <div>
                                 <span class="block text-xs text-gray-500">GITHUB</span>
                                 <span class="text-white font-sans font-semibold">github.com/Camilaamrl</span>
                             </div>
                         </a>
-                    </div>
-                </div>
-
-                <div class="lg:col-span-7">
-                    <form id="contact-form" onsubmit="handleFormSubmit(event)" class="glass-card p-8 rounded-2xl space-y-6">
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                            <div class="space-y-2">
-                                <label class="block text-xs font-mono text-gray-400">SEU NOME</label>
-                                <input type="text" required class="w-full bg-gray-950 border border-gray-800 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-cyan-500 transition" placeholder="Nome Completo">
-                            </div>
-                            <div class="space-y-2">
-                                <label class="block text-xs font-mono text-gray-400">SEU E-MAIL</label>
-                                <input type="email" required class="w-full bg-gray-950 border border-gray-800 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-cyan-500 transition" placeholder="seu@email.com">
-                            </div>
-                        </div>
-
-                        <div class="space-y-2">
-                            <label class="block text-xs font-mono text-gray-400">ASSUNTO</label>
-                            <input type="text" required class="w-full bg-gray-950 border border-gray-800 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-cyan-500 transition" placeholder="Oportunidade / Projeto / Parceria">
-                        </div>
-
-                        <div class="space-y-2">
-                            <label class="block text-xs font-mono text-gray-400">MENSAGEM</label>
-                            <textarea rows="4" required class="w-full bg-gray-950 border border-gray-800 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-cyan-500 transition" placeholder="Escreva sua mensagem..."></textarea>
-                        </div>
-
-                        <button type="submit" class="w-full py-4 rounded-xl bg-gradient-to-r from-cyan-500 to-indigo-600 text-black font-bold text-sm shadow-lg shadow-cyan-500/20 hover:opacity-95 transition flex items-center justify-center gap-2">
-                            <i class="fa-solid fa-paper-plane"></i> Enviar Mensagem
-                        </button>
-                    </form>
-                    
-                    <!-- Success Box -->
-                    <div id="success-box" class="hidden mt-4 p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-sm font-mono text-center">
-                        ✓ Mensagem enviada com sucesso! Entrarei em contato em breve.
                     </div>
                 </div>
             </div>
@@ -765,17 +768,8 @@
             requestAnimationFrame(animateNeural);
         }
 
-        animateNeural();
-
-        // Simulated Form Submit without alert()
-        function handleFormSubmit(e) {
-            e.preventDefault();
-            const successBox = document.getElementById('success-box');
-            successBox.classList.remove('hidden');
-            document.getElementById('contact-form').reset();
-            setTimeout(() => {
-                successBox.classList.add('hidden');
-            }, 5000);
+        if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+            animateNeural();
         }
     </script>
 </body>
